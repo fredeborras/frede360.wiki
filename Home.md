@@ -1,4 +1,4 @@
-# Welcome to the Frede360 wiki!
+# Welcome to the Frede360!
 
 This app allows the user to login or register his profile and see a list of images and its' details.
 
